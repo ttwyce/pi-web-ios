@@ -20,6 +20,10 @@ fi
 git -C "$source" checkout --quiet -- .
 git -C "$source" apply "$patch_file"
 
+# EasyTier pins its Rust version in rust-toolchain.toml; make sure that toolchain has the iOS target.
+echo "==> rust toolchain: $(cd "$source" && rustup show active-toolchain 2>&1 | tr -d '\n')"
+(cd "$source" && rustup target add aarch64-apple-ios)
+
 clang_bin="$(xcrun --find clang)"
 toolchain_usr="${clang_bin%/bin/clang}"
 clang_rt_dir="$(cd "${toolchain_usr}/lib/clang" && cd "$(ls | sort -V | tail -1)/lib/darwin" && pwd)"

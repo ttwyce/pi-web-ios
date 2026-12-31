@@ -50,8 +50,11 @@ jobs:
       - name: Cache EasyTier build
         uses: actions/cache@v4
         with:
-          path: build/easytier
-          key: easytier-ios-v2.7.2-${{ hashFiles('scripts/easytier.patch', 'ios/scripts/build-native-ios.sh') }}
+          path: |
+            build/easytier
+            ~/.cargo/registry
+            ~/.cargo/git
+          key: easytier-ios-v2.7.2-${{ hashFiles('scripts/easytier.patch') }}
 
       - name: Build unsigned IPA
         run: bash ios/scripts/ci-build.sh
