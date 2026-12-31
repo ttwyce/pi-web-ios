@@ -1,30 +1,45 @@
 # Pi Web for iOS
 
-Unofficial iOS port of [agegr/pi-web-android](https://github.com/agegr/pi-web-android) (MIT, 0.9.0 / ec78e3e).
+[简体中文](README.zh-CN.md)
 
-Opens Pi Web (on your Mac / Windows PC) from an iPhone on any network: scan the computer's code once, EasyTier embeds in the app (no TUN, no VPN slot) and Pi Web appears at http://127.0.0.1:<port> in a WKWebView.
+This repository is an iOS port of [Pi Web for Android](https://github.com/agegr/pi-web-android) by [agegr](https://github.com/agegr), rebuilt for iPhone on iOS 16.0 or later (arm64). The original author and the original MIT licence are kept: see [LICENSE](LICENSE).
 
-- Minimum iOS 16.0, arm64.
-- Built as an **unsigned / ad-hoc signed IPA** (no Apple Developer account, no Apple signing certificate). Install method is up to the user (jailbreak / TrollStore / AppSync / re-sign).
-- iOS port lives in `ios/`. The upstream Android project is imported into the repository root on the first CI run as the base (app/, gradle/, scripts/, ...).
+Opens [Pi Web](https://github.com/agegr/pi-web) at home from an iPhone, on any network. Scan a code once; no account, no VPN, no HTTPS setup.
+
+**[Download the IPA](https://github.com/ttwyce/pi-web-ios/releases/latest/download/pi-web-ios.ipa)**
+
+> **Early version.** It needs the newest desktop app of Pi Web with **Phone Access from Anywhere** ([agegr/pi-web#2361](https://github.com/agegr/pi-web/pull/2361)).
+
+## Use
+
+1. In Pi Web's menu on the Mac or Windows PC, choose **Connect a Phone…**.
+2. In this app, choose **Scan Code**.
+
+The app connects, signs in and shows Pi Web. The pages come from the computer, so updating Pi Web there is usually enough.
+
+Scan another computer's code to add it. To switch, hold the app's icon, or go back from the page: each computer has a card with its page as last seen, kept on the phone only. There you open, remove and add computers. Each keeps its own sign-in, and the last three stay connected while the app is open, so switching back takes no time.
+
+iOS suspends apps in the background, so coming back can take a moment to reconnect.
+
+It needs iOS 16.0 or later on an arm64 iPhone.
+
+## How it works
+
+- [EasyTier](https://github.com/EasyTier/EasyTier) runs inside the app and connects the phone directly to the computer, encrypted. It uses no VPN slot.
+- Pi Web appears at `http://127.0.0.1:<port>` on the phone, in a WKWebView.
+- The code holds the network's key, a login code that works once, and which computer it is. The app checks the computer's own key before it sends anything, so another device with the network's key cannot take its place. The password never leaves the computer.
+- Each computer has a WKWebView data store of its own (iOS 17 and later; iOS 16 shares one), since all of them are `127.0.0.1` here.
+- When the computer goes away, the app reconnects by itself, shows how far it has come, and says when it is back.
+- EasyTier has [one change](scripts/easytier.patch): a new connection looks for the computer twice a second at first instead of every five seconds, and asks again after one second when a question got lost.
+
+Some pairs of networks allow no direct connection. The traffic then goes through a server that relays it and cannot read it, which is slower.
 
 ## Build
 
-The GitHub Actions workflow `.github/workflows/ios.yml` runs on every push to `main` (macOS runner, free for public repos):
+The [workflow](.github/workflows/ios.yml) builds the app on every push: EasyTier's iOS library (no TUN) with `scripts/easytier.patch`, the Xcode project from `ios/` with XcodeGen, then an unsigned IPA published to the `ios-latest` release.
 
-1. imports `agegr/pi-web-android` @ ec78e3e (first run only)
-2. builds EasyTier v2.7.2 `easytier-ios` static library (no TUN C ABI) with `scripts/easytier.patch`
-3. generates the Xcode project with XcodeGen and builds with `CODE_SIGNING_ALLOWED=NO`
-4. ad-hoc signs (`codesign -s -`, not an Apple identity), zips `Payload/PiWeb.app` into `pi-web-ios.ipa`
-5. publishes it to the rolling GitHub Release `ios-latest`
+The iOS port lives in `ios/`; the Android sources from the original repository are kept at the root as the base.
 
-## Differences from Android
+## License
 
-- No background keep-alive: iOS suspends the app in background; the tunnel reconnects when the app returns to foreground.
-- Per-computer WebView profiles use `WKWebsiteDataStore(forIdentifier:)` on iOS 17+; on iOS 16 all computers share the default cookie store (same fallback the Android app has for old WebViews).
-- TLS gate pinning is identical: pin = base64url(SHA256(SPKI DER)[0..16]), ALPN `pi-web`.
-- Notification shim injected at document start via `WKUserScript` + `WKScriptMessageHandler`, shown with local `UNUserNotificationCenter` notifications.
-
-## Licence
-
-MIT for this port (see LICENSE, original copyright agegr); EasyTier is LGPL-3.0 (see Licenses/NOTICE.txt).
+[MIT](LICENSE). EasyTier is under the [LGPL v3](app/src/main/assets/licenses/EasyTier-LICENSE.txt), see [the notice](app/src/main/assets/licenses/NOTICE.txt).

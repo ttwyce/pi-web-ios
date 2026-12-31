@@ -2,14 +2,14 @@ name: iOS
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: ios-main
+  group: ios-master
   cancel-in-progress: true
 
 jobs:
@@ -19,11 +19,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: master
           fetch-depth: 0
 
-      - name: Mirror main to master (default branch)
-        run: git push origin HEAD:refs/heads/master --force
+      - name: Remove old main branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REPO="${{ github.repository }}"
+          if gh api -X DELETE "repos/$REPO/git/refs/heads/main" >/dev/null 2>&1; then
+            echo "deleted old main branch"
+          else
+            echo "old main branch not present"
+          fi
 
       - name: Import upstream pi-web-android (first run only)
         if: hashFiles('app/src/main/AndroidManifest.xml') == ''
@@ -40,7 +48,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "Import pi-web-android 0.9.0 (ec78e3e) as base" || true
-          git push origin main
+          git push origin master
 
       - name: Rust toolchain
         uses: dtolnay/rust-toolchain@stable
@@ -79,9 +87,9 @@ jobs:
           tail -c 40000 "$LOG" | base64 | tr -d '\n\r ' > /tmp/b64.txt
           REPO="${{ github.repository }}"
           FN="ci-log-run${GITHUB_RUN_NUMBER}.txt"
-          python3 -c "import json; b={'message':'ci log','content':open('/tmp/b64.txt').read().strip(),'branch':'main'}; print(json.dumps(b))" > /tmp/body.json
+          python3 -c "import json; b={'message':'ci log','content':open('/tmp/b64.txt').read().strip(),'branch':'master'}; print(json.dumps(b))" > /tmp/body.json
           if ! gh api -X PUT "repos/$REPO/contents/$FN" --input /tmp/body.json > /tmp/put.out 2> /tmp/put.err; then
-            ERR=$(cat /tmp/put.err | tr -d '\r' | tr '\n' ' ' | cut -c1-800 | sed 's/%/%25g/')
+            ERR=$(cat /tmp/put.err | tr -d '\r' | tr '\n' ' ' | cut -c1-800 | sed 's/%/%25g')
             echo "::error title=ci-log upload failed::$ERR"
           fi
 
