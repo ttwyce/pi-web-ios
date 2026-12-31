@@ -124,9 +124,9 @@ enum PairingError: Error, Equatable {
 
     var message: String {
         switch self {
-        case .notPairing: return "这不是 Pi Web 的配对码。"
-        case .oldApp: return "这个码来自更新版本的 Pi Web。更新本应用后再扫一次。"
-        case .oldComputer: return "这个码来自旧版本的 Pi Web。先在电脑上更新它，再扫新码。"
+        case .notPairing: return "This is not a Pi Web code."
+        case .oldApp: return "This code is from a newer Pi Web. Update the app, then scan it again."
+        case .oldComputer: return "This code is from an older Pi Web. Update it on your computer, then scan the new code."
         }
     }
 }
