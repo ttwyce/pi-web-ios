@@ -83,7 +83,7 @@ final class WebScreenController: UIViewController, WKNavigationDelegate, WKUIDel
 
     /// The page is to take itself for hidden while the app is in the background.
     func away(_ now: Bool) {
-        webView.evaluateJavaScript("window.piWebAway?.\(\(now ? "true" : "false"))", completionHandler: nil)
+        webView.evaluateJavaScript("window.piWebAway?.\(now ? "true" : "false"))", completionHandler: nil)
     }
 
     /// The page that showed the notification opens the session itself; one loaded since then goes to its address.
