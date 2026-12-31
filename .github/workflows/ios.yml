@@ -57,24 +57,29 @@ jobs:
           key: easytier-ios-v2.7.2-${{ hashFiles('scripts/easytier.patch') }}
 
       - name: Build unsigned IPA
-        run: bash ios/scripts/ci-build.sh
+        run: |
+          if bash ios/scripts/ci-build.sh; then
+            exit 0
+          fi
+          [ -f ios-build.log ] || echo "no log" > ios-build.log
+          MSG=$(grep -E "error:|error |fatal error|BUILD FAILED|does not exist|undefined symbol|Uncategorized" ios-build.log | tail -25 | tr -d '\r' | tr '\n' '|' | cut -c1-1500 | sed 's/%/%25/g')
+          echo "::error title=build failed::$MSG"
+          exit 1
 
       - name: Publish failure log
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -e
           LOG=ios-build.log
           [ -f "$LOG" ] || echo "build failed before any log" > "$LOG"
-          tail -c 50000 "$LOG" > ci-log.txt
-          B64=$(base64 < ci-log.txt | tr -d '\n\r ')
+          tail -c 40000 "$LOG" | base64 | tr -d '\n\r ' > /tmp/b64.txt
           REPO="${{ github.repository }}"
           SHA=$(gh api "repos/$REPO/contents/ci-log.txt" --jq .sha 2>/dev/null || true)
-          if [ -n "$SHA" ]; then
-            gh api -X PUT "repos/$REPO/contents/ci-log.txt" -f message="ci log $(date -u +%FT%TZ)" -f content="$B64" -f sha="$SHA" -f branch=main > /dev/null
-          else
-            gh api -X PUT "repos/$REPO/contents/ci-log.txt" -f message="ci log $(date -u +%FT%TZ)" -f content="$B64" -f branch=main > /dev/null
+          SHA="$SHA" python3 -c "import json,os; b={'message':'ci log','content':open('/tmp/b64.txt').read().strip(),'branch':'main'}; s=os.environ.get('SHA',''); b.update({'sha':s} if s else {}); print(json.dumps(b))" > /tmp/body.json
+          if ! gh api -X PUT "repos/$REPO/contents/ci-log.txt" --input /tmp/body.json > /tmp/put.out 2> /tmp/put.err; then
+            ERR=$(cat /tmp/put.err | tr -d '\r' | tr '\n' ' ' | cut -c1-800 | sed 's/%/%25g/')
+            echo "::error title=ci-log upload failed::$ERR"
           fi
 
       - name: Publish release
