@@ -1,0 +1,318 @@
+
+[1m[92m   Compiling[0m kcp-sys v0.1.0 (https://github.com/EasyTier/kcp-sys?rev=a83d0952c4b0e9ebf64264f1ea50342141dd71ce#a83d0952)
+[1m[92m   Compiling[0m matchers v0.2.0
+[1m[92m   Compiling[0m rust-i18n v4.2.2
+[1m[92m   Compiling[0m guarden-macros v0.3.0
+[1m[92m   Compiling[0m http-body-util v0.1.5
+[1m[92m   Compiling[0m pbjson v0.9.0
+[1m[92m   Compiling[0m globwalk v0.9.1
+[1m[92m   Compiling[0m aes v0.8.4
+[1m[92m   Compiling[0m sha1 v0.10.7
+[1m[92m   Compiling[0m ctr v0.9.2
+[1m[92m   Compiling[0m webpki-roots v1.0.11
+[1m[92m   Compiling[0m quinn v0.11.12
+[1m[92m   Compiling[0m rand_pcg v0.10.2
+[1m[92m   Compiling[0m ringbuf v0.5.2
+[1m[92m   Compiling[0m tracing-log v0.2.0
+[1m[92m   Compiling[0m futures-executor v0.3.34
+[1m[92m   Compiling[0m quick-xml v0.42.0
+[1m[92m   Compiling[0m network-interface v2.0.5
+[1m[92m   Compiling[0m delegate v0.13.5
+[1m[92m   Compiling[0m nibble_vec v0.1.0
+[1m[92m   Compiling[0m serde_spanned v1.1.1
+[1m[92m   Compiling[0m dirs-sys v0.3.7
+[1m[92m   Compiling[0m thread_local v1.1.10
+[1m[92m   Compiling[0m managed v0.8.0
+[1m[92m   Compiling[0m array-const-fn-init v0.1.1
+[1m[92m   Compiling[0m lru-slab v0.1.3
+[1m[92m   Compiling[0m no-std-net v0.6.0
+[1m[92m   Compiling[0m ip_network v0.4.1
+[1m[92m   Compiling[0m nu-ansi-term v0.50.3
+[1m[92m   Compiling[0m md5 v0.7.0
+[1m[92m   Compiling[0m paste v1.0.15
+[1m[92m   Compiling[0m ip_network_table-deps-treebitmap v0.5.0
+[1m[92m   Compiling[0m home v0.5.12
+[1m[92m   Compiling[0m endian-type v0.1.2
+[1m[92m   Compiling[0m resolv-conf v0.7.6
+[1m[92m   Compiling[0m yansi v1.0.1
+[1m[92m   Compiling[0m bytecount v0.6.9
+[1m[92m   Compiling[0m toml_writer v1.1.2+spec-1.1.0
+[1m[92m   Compiling[0m papergrid v0.18.0
+[1m[92m   Compiling[0m toml v1.1.6+spec-1.1.0
+[1m[92m   Compiling[0m ariadne v0.6.0
+[1m[92m   Compiling[0m hickory-resolver v0.25.2
+[1m[92m   Compiling[0m radix_trie v0.2.1
+[1m[92m   Compiling[0m quinn-proto v0.11.19
+[1m[92m   Compiling[0m which v4.4.2
+[1m[92m   Compiling[0m ip_network_table v0.2.0
+[1m[92m   Compiling[0m stun_codec v0.4.0
+[1m[92m   Compiling[0m tracing-subscriber v0.3.23
+[1m[92m   Compiling[0m prefix-trie v0.10.1
+[1m[92m   Compiling[0m pnet_base v0.35.0
+[1m[92m   Compiling[0m dirs v4.0.0
+[1m[92m   Compiling[0m plist v1.10.1
+[1m[92m   Compiling[0m async-ringbuf v0.3.9
+[1m[92m   Compiling[0m futures v0.3.34
+[1m[92m   Compiling[0m aes-gcm v0.10.3
+[1m[92m   Compiling[0m easytier v2.7.2 (/Users/runner/work/pi-web-ios/pi-web-ios/build/easytier/easytier)
+[1m[92m   Compiling[0m guarden v0.3.0
+[1m[92m   Compiling[0m derive_builder_macro v0.20.2
+[1m[92m   Compiling[0m zstd v0.14.5
+[1m[92m   Compiling[0m bon v3.10.1
+[1m[92m   Compiling[0m encoding-utils v0.1.0
+[1m[92m   Compiling[0m crypto_box v0.9.1
+[1m[92m   Compiling[0m netdev v0.31.0
+[1m[92m   Compiling[0m clap_complete v4.6.11
+[1m[92m   Compiling[0m tower-http v0.6.11
+[1m[92m   Compiling[0m argon2 v0.5.3
+[1m[92m   Compiling[0m dirs v6.0.0
+[1m[92m   Compiling[0m rust-i18n-macro v4.2.2
+[1m[92m   Compiling[0m hyper-rustls v0.27.9
+[1m[92m   Compiling[0m ordered_hash_map v0.6.1
+[1m[92m   Compiling[0m lzokay-native v0.2.0
+[1m[92m   Compiling[0m pem v4.0.0
+[1m[92m   Compiling[0m yasna v0.6.0
+[1m[92m   Compiling[0m prefix-trie v0.7.0
+[1m[92m   Compiling[0m testing_table v0.3.0
+[1m[92m   Compiling[0m crossbeam-queue v0.3.14
+[1m[92m   Compiling[0m quanta v0.12.6
+[1m[92m   Compiling[0m tabled_derive v0.12.0
+[1m[92m   Compiling[0m ipnetwork v0.20.0
+[1m[92m   Compiling[0m git-version-macro v0.3.9
+[1m[92m   Compiling[0m pnet_sys v0.35.0
+[1m[92m   Compiling[0m humantime v2.4.0
+[1m[92m   Compiling[0m nonempty v0.7.0
+[1m[92m   Compiling[0m wildmatch v2.6.1
+[1m[92m   Compiling[0m xml-rs v0.8.29
+[1m[92m   Compiling[0m atomic-shim v0.2.0
+[1m[92m   Compiling[0m hex v0.4.3
+[1m[92m   Compiling[0m xml v1.4.0
+[1m[92m   Compiling[0m xmltree v0.12.0
+[1m[92m   Compiling[0m service-manager v0.8.0 (https://github.com/EasyTier/service-manager-rs.git?branch=main#5eb28f7a)
+[1m[92m   Compiling[0m boringtun v0.7.1
+[1m[92m   Compiling[0m easytier-core v2.7.2 (/Users/runner/work/pi-web-ios/pi-web-ios/build/easytier/easytier-core)
+[1m[92m   Compiling[0m humantime-serde v1.1.1
+[1m[92m   Compiling[0m forwarded-header-value v0.1.1
+[1m[92m   Compiling[0m git-version v0.3.9
+[1m[92m   Compiling[0m pnet_datalink v0.35.0
+[1m[92m   Compiling[0m tabled v0.22.0
+[1m[92m   Compiling[0m crossbeam v0.8.5
+[1m[92m   Compiling[0m hickory-server v0.25.2
+[1m[92m   Compiling[0m rcgen v0.14.10
+[1m[92m   Compiling[0m reqwest v0.13.5
+[1m[92m   Compiling[0m shellexpand v3.1.2
+[1m[92m   Compiling[0m clap_complete_nushell v4.6.2
+[1m[92m   Compiling[0m natpmp v0.5.0
+[1m[92m   Compiling[0m derive_builder v0.20.2
+[1m[92m   Compiling[0m hickory-client v0.25.2
+[1m[92m   Compiling[0m tokio-websockets v0.13.2 (https://github.com/EasyTier/tokio-websockets#dc9771c7)
+[1m[92m   Compiling[0m flume v0.12.0
+[1m[92m   Compiling[0m atomic-write-file v0.3.1
+[1m[92m   Compiling[0m easytier-ffi v0.1.0 (/Users/runner/work/pi-web-ios/pi-web-ios/build/easytier/easytier-contrib/easytier-ffi)
+[1m[92m   Compiling[0m tun-easytier v1.1.1 (https://github.com/EasyTier/rust-tun?rev=43621f70b02c47086b40d34fdde997719668a6c0#43621f70)
+[1m[92m   Compiling[0m hkdf v0.12.4
+[1m[92m   Compiling[0m gethostname v1.1.0
+[1m[92m   Compiling[0m humansize v2.1.3
+[1m[92m   Compiling[0m async-recursion v1.1.1
+[1m[92m   Compiling[0m seahash v4.1.0
+[1m[92m   Compiling[0m atomic_refcell v0.1.14
+[1m[92m   Compiling[0m sys-locale v0.3.2
+[1m[33mwarning[0m[1m: unused import: `env`[0m
+ [1m[94m--> [0measytier/src/common/machine_id.rs:2:5
+  [1m[94m|[0m
+[1m[94m2[0m [1m[94m|[0m     env,
+  [1m[94m|[0m     [1m[33m^^^[0m
+  [1m[94m|[0m
+  [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: function `non_empty_os_string` is never used[0m
+  [1m[94m--> [0measytier/src/common/machine_id.rs:69:4
+   [1m[94m|[0m
+[1m[94m69[0m [1m[94m|[0m fn non_empty_os_string(value: Option<OsString>) -> Option<OsString> {
+   [1m[94m|[0m    [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `easytier` (lib) generated 2 warnings (run `cargo fix --lib -p easytier` to apply 1 suggestion)
+[1m[92m   Compiling[0m easytier-ios v0.1.0 (/Users/runner/work/pi-web-ios/pi-web-ios/build/easytier/easytier-contrib/easytier-ios)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 11m 36s
+-rw-r--r--  1 runner  staff   175M Dec 31 05:27 /Users/runner/work/pi-web-ios/pi-web-ios/ios/Native/libeasytier_ios.a
+== xcodegen ==
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb.xcodeproj
+== xcodebuild ==
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project PiWeb.xcodeproj -scheme PiWeb -sdk iphoneos -configuration Release -derivedDataPath /Users/runner/work/pi-web-ios/pi-web-ios/ios/build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    SDKROOT = iphoneos18.5
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:03cabea4104f434921ab5a541734f2716b15c050, name:My Mac }
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'PiWeb' in project 'PiWeb' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 49c38252962b72fe15afe2c27adecdf9
+Build description path: /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/XCBuildData/49c38252962b72fe15afe2c27adecdf9.xcbuilddata
+CreateBuildDirectory /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb-d200c26f20fa97d2fd1380506c736fde-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb.xcodeproj
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb-d200c26f20fa97d2fd1380506c736fde-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb.hmap (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb.DependencyStaticMetadataFileList (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb.DependencyMetadataFileList (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-project-headers.hmap (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-own-target-headers.hmap (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-generated-files.hmap (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-all-target-headers.hmap (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-all-non-framework-target-headers.hmap (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb_const_extract_protocols.json (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.SwiftFileList (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.SwiftConstValuesFileList (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.LinkFileList (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb-OutputFileMap.json (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    write-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb-OutputFileMap.json
+
+MkDir /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    /bin/mkdir -p /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app
+
+ProcessInfoPlistFile /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app/Info.plist /Users/runner/work/pi-web-ios/pi-web-ios/ios/Config/Info.plist (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    builtin-infoPlistUtility /Users/runner/work/pi-web-ios/pi-web-ios/ios/Config/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app/Info.plist
+
+CpResource /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app/NOTICE.txt /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Licenses/NOTICE.txt (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Licenses/NOTICE.txt /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app
+
+CpResource /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app/GPL-3.0.txt /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Licenses/GPL-3.0.txt (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Licenses/GPL-3.0.txt /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app
+
+CpResource /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app/EasyTier-LICENSE.txt /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Licenses/EasyTier-LICENSE.txt (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Licenses/EasyTier-LICENSE.txt /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/PiWeb.app
+
+SwiftDriver PiWeb normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PiWeb -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-generated-files.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-own-target-headers.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-project-headers.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/Native -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb-Swift.h -import-objc-header /Users/runner/work/pi-web-ios/pi-web-ios/ios/Native/PiWeb-Bridging-Header.h -pch-output-dir /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PrecompiledHeaders -working-directory /Users/runner/work/pi-web-ios/pi-web-ios/ios -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation PiWeb normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PiWeb -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-generated-files.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-own-target-headers.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-project-headers.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/Native -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb-Swift.h -import-objc-header /Users/runner/work/pi-web-ios/pi-web-ios/ios/Native/PiWeb-Bridging-Header.h -pch-output-dir /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PrecompiledHeaders -working-directory /Users/runner/work/pi-web-ios/pi-web-ios/ios -no-emit-module-separately-wmo
+
+SwiftGeneratePch normal arm64 Compiling\ bridging\ header (in target 'PiWeb' from project 'PiWeb')
+
+PrecompileSwiftBridgingHeader normal arm64 (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling bridging header (in target 'PiWeb' from project 'PiWeb')
+
+SwiftCompile normal arm64 Compiling\ AppModel.swift,\ Gate.swift,\ Line.swift,\ Notices.swift,\ Pairing.swift,\ PiWebApp.swift,\ Pictures.swift,\ RootView.swift,\ Scanner.swift,\ Tunnel.swift,\ WebScreen.swift,\ WebStores.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/AppModel.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Gate.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Line.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Notices.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Pairing.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/PiWebApp.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Pictures.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/RootView.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Scanner.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Tunnel.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/WebScreen.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/WebStores.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PrecompiledHeaders/PiWeb-Bridging-Header.pch (in target 'PiWeb' from project 'PiWeb')
+
+CompileSwift normal arm64 (in target 'PiWeb' from project 'PiWeb')
+    cd /Users/runner/work/pi-web-ios/pi-web-ios/ios
+    
+/Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/WebScreen.swift:86:63: error: string interpolation can only appear inside a string literal
+        webView.evaluateJavaScript("window.piWebAway?.\(\(now ? "true" : "false"))", completionHandler: nil)
+                                                              ^
+
+Failed frontend command:
+/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/AppModel.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Gate.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Line.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Notices.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Pairing.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/PiWebApp.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Pictures.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/RootView.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Scanner.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Tunnel.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/WebScreen.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/WebStores.swift -supplementary-output-file-map /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/supplementaryOutputs-1 -target arm64-apple-ios16.0 -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -I /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos -no-color-diagnostics -g -debug-info-format\=dwarf -dwarf-version\=4 -module-cache-path /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/ModuleCache.noindex -swift-version 5 -enforce-exclusivity\=checked -O -serialize-debugging-options -const-gather-protocols-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWeb_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios -resource-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift -file-compilation-dir /Users/runner/work/pi-web-ios/pi-web-ios/ios -Xcc -ivfsstatcache -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-generated-files.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-own-target-headers.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/PiWeb-project-headers.hmap -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/Native -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/DerivedSources -import-objc-header /Users/runner/work/pi-web-ios/pi-web-ios/ios/Native/PiWeb-Bridging-Header.h -pch-output-dir /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PrecompiledHeaders -module-name PiWeb -frontend-parseable-output -disable-clang-spi -target-sdk-version 18.5 -target-sdk-name iphoneos18.5 -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -enable-default-cmo -num-threads 3 -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/AppModel.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Gate.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Line.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Notices.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Pairing.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWebApp.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Pictures.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/RootView.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Scanner.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Tunnel.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/WebScreen.o -o /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/WebStores.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/AppModel.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Gate.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Line.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Notices.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Pairing.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/PiWebApp.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Pictures.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/RootView.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Scanner.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/Tunnel.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/WebScreen.o -index-unit-output-path /PiWeb.build/Release-iphoneos/PiWeb.build/Objects-normal/arm64/WebStores.o
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'PiWeb' from project 'PiWeb')
+** BUILD FAILED **
+
+
+The following build commands failed:
+	CompileSwift normal arm64 (in target 'PiWeb' from project 'PiWeb')
+	SwiftCompile normal arm64 Compiling\ AppModel.swift,\ Gate.swift,\ Line.swift,\ Notices.swift,\ Pairing.swift,\ PiWebApp.swift,\ Pictures.swift,\ RootView.swift,\ Scanner.swift,\ Tunnel.swift,\ WebScreen.swift,\ WebStores.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/AppModel.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Gate.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Line.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Notices.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Pairing.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/PiWebApp.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Pictures.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/RootView.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Scanner.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/Tunnel.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/WebScreen.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/PiWeb/WebStores.swift /Users/runner/work/pi-web-ios/pi-web-ios/ios/build/Build/Intermediates.noindex/PrecompiledHeaders/PiWeb-Bridging-Header.pch (in target 'PiWeb' from project 'PiWeb')
+	Building project PiWeb with scheme PiWeb and configuration Release
+(3 failures)
