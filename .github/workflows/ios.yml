@@ -22,6 +22,9 @@ jobs:
           ref: main
           fetch-depth: 0
 
+      - name: Mirror main to master (default branch)
+        run: git push origin HEAD:refs/heads/master --force
+
       - name: Import upstream pi-web-android (first run only)
         if: hashFiles('app/src/main/AndroidManifest.xml') == ''
         run: |
@@ -75,9 +78,9 @@ jobs:
           [ -f "$LOG" ] || echo "build failed before any log" > "$LOG"
           tail -c 40000 "$LOG" | base64 | tr -d '\n\r ' > /tmp/b64.txt
           REPO="${{ github.repository }}"
-          SHA=$(gh api "repos/$REPO/contents/ci-log.txt" --jq .sha 2>/dev/null || true)
-          SHA="$SHA" python3 -c "import json,os; b={'message':'ci log','content':open('/tmp/b64.txt').read().strip(),'branch':'main'}; s=os.environ.get('SHA',''); b.update({'sha':s} if s else {}); print(json.dumps(b))" > /tmp/body.json
-          if ! gh api -X PUT "repos/$REPO/contents/ci-log.txt" --input /tmp/body.json > /tmp/put.out 2> /tmp/put.err; then
+          FN="ci-log-run${GITHUB_RUN_NUMBER}.txt"
+          python3 -c "import json; b={'message':'ci log','content':open('/tmp/b64.txt').read().strip(),'branch':'main'}; print(json.dumps(b))" > /tmp/body.json
+          if ! gh api -X PUT "repos/$REPO/contents/$FN" --input /tmp/body.json > /tmp/put.out 2> /tmp/put.err; then
             ERR=$(cat /tmp/put.err | tr -d '\r' | tr '\n' ' ' | cut -c1-800 | sed 's/%/%25g/')
             echo "::error title=ci-log upload failed::$ERR"
           fi
