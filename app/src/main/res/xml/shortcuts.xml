@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="setup" android:enabled="true" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/computers">
+        <intent android:action="io.github.agegr.piweb.COMPUTERS" android:targetPackage="io.github.agegr.piweb" android:targetClass="io.github.agegr.piweb.MainActivity" />
+    </shortcut>
+</shortcuts>

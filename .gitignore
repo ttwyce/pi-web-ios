@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+app/src/main/jniLibs/
+*.apk
+*.jks
+*.keystore
+*.p12
+
+*.ipa
+Payload/
+ios-build.log
+ci-log.txt
