@@ -1,0 +1,11 @@
+libeasytier_ios.a bundled in this app is built from EasyTier's own source
+(https://github.com/EasyTier/EasyTier, tag v2.7.2), licensed under the GNU
+Lesser General Public License v3 (EasyTier-LICENSE.txt, which builds on
+GPL-3.0.txt), with the same one change as pi-web-android
+(scripts/easytier.patch in https://github.com/agegr/pi-web-android), under the
+same license: a new connection looks for other devices more often in its first
+30 seconds, and repeats its first questions sooner when they get no answer.
+You may build the app with another version of EasyTier: ios/scripts/build-native-ios.sh
+makes the library. The iOS wrapper used here is EasyTier's easytier-contrib/easytier-ios.
+
+Source code: https://github.com/EasyTier/EasyTier, tag v2.7.2

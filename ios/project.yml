@@ -1,0 +1,40 @@
+name: PiWeb
+options:
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+targets:
+  PiWeb:
+    type: application
+    platform: iOS
+    sources:
+      - path: PiWeb
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.piweb.ios
+        PRODUCT_NAME: PiWeb
+        INFOPLIST_FILE: Config/Info.plist
+        GENERATE_INFOPLIST_FILE: "NO"
+        SWIFT_OBJC_BRIDGING_HEADER: Native/PiWeb-Bridging-Header.h
+        HEADER_SEARCH_PATHS: "$(SRCROOT)/Native"
+        OTHER_LDFLAGS: "$(inherited) -L$(SRCROOT)/Native -leasytier_ios -lresolv -liconv -lc++ -framework Security -framework CoreFoundation -framework SystemConfiguration -framework Network"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
+        DEVELOPMENT_TEAM: ""
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_STRICT_CONCURRENCY: minimal
+schemes:
+  PiWeb:
+    build:
+      targets:
+        PiWeb: all
+    run:
+      config: Debug
+    archive:
+      config: Release
