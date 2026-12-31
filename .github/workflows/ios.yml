@@ -1,0 +1,87 @@
+name: iOS
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-main
+  cancel-in-progress: true
+
+jobs:
+  ipa:
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Import upstream pi-web-android (first run only)
+        if: hashFiles('app/src/main/AndroidManifest.xml') == ''
+        run: |
+          set -euo pipefail
+          git clone --quiet https://github.com/agegr/pi-web-android /tmp/upstream
+          git -C /tmp/upstream checkout --quiet ec78e3eef408111f56a6d0b1801ebb6e379ba837
+          for p in app gradle gradlew gradlew.bat scripts build.gradle.kts settings.gradle.kts gradle.properties; do
+            cp -R "/tmp/upstream/$p" .
+          done
+          cp /tmp/upstream/.gitignore .gitignore
+          printf '\n*.ipa\nPayload/\nios-build.log\nci-log.txt\n' >> .gitignore
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import pi-web-android 0.9.0 (ec78e3e) as base" || true
+          git push origin main
+
+      - name: Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+
+      - name: Tools
+        run: brew install protobuf xcodegen
+
+      - name: Cache EasyTier build
+        uses: actions/cache@v4
+        with:
+          path: build/easytier
+          key: easytier-ios-v2.7.2-${{ hashFiles('scripts/easytier.patch', 'ios/scripts/build-native-ios.sh') }}
+
+      - name: Build unsigned IPA
+        run: bash ios/scripts/ci-build.sh
+
+      - name: Publish failure log
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          LOG=ios-build.log
+          [ -f "$LOG" ] || echo "build failed before any log" > "$LOG"
+          tail -c 50000 "$LOG" > ci-log.txt
+          B64=$(base64 < ci-log.txt | tr -d '\n\r ')
+          REPO="${{ github.repository }}"
+          SHA=$(gh api "repos/$REPO/contents/ci-log.txt" --jq .sha 2>/dev/null || true)
+          if [ -n "$SHA" ]; then
+            gh api -X PUT "repos/$REPO/contents/ci-log.txt" -f message="ci log $(date -u +%FT%TZ)" -f content="$B64" -f sha="$SHA" -f branch=main > /dev/null
+          else
+            gh api -X PUT "repos/$REPO/contents/ci-log.txt" -f message="ci log $(date -u +%FT%TZ)" -f content="$B64" -f branch=main > /dev/null
+          fi
+
+      - name: Publish release
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          REPO="${{ github.repository }}"
+          gh release delete ios-latest --repo "$REPO" --yes --cleanup-tag || true
+          gh release create ios-latest pi-web-ios.ipa --repo "$REPO" \
+            --title "Pi Web for iOS — unsigned IPA (latest)" \
+            --notes "Commit ${GITHUB_SHA}. Minimum iOS 16.0, arm64. No Apple signing (ad-hoc only)."
