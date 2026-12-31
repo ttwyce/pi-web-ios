@@ -15,6 +15,19 @@ curl -fsSL "https://raw.githubusercontent.com/agegr/pi-web-android/$UP/app/src/m
 echo "== native =="
 bash "$ROOT/ios/scripts/build-native-ios.sh"
 
+echo "== icon =="
+ICONSET="$ROOT/ios/PiWeb/Assets.xcassets/AppIcon.appiconset"
+mkdir -p "$ICONSET"
+ICON_SRC="$ROOT/app/src/main/res/drawable-nodpi/logo.png"
+if ! swift "$ROOT/ios/scripts/make-icon.swift" "$ICON_SRC" "$ICONSET/AppIcon.png"; then
+  echo "swift icon generator failed, falling back to sips"
+  TMPI=$(mktemp -d)
+  sips -z 676 676 "$ICON_SRC" --out "$TMPI/logo.png" >/dev/null
+  sips --padToHeightWidth 1024 1024 --padColor FFFFFF "$TMPI/logo.png" --out "$ICONSET/AppIcon.png" >/dev/null
+fi
+test -s "$ICONSET/AppIcon.png"
+ls -l "$ICONSET/AppIcon.png"
+
 echo "== xcodegen =="
 cd "$ROOT/ios"
 xcodegen generate
