@@ -96,9 +96,10 @@ final class Line {
         let tcp = NWProtocolTCP.Options()
         tcp.noDelay = true
         tcp.connectionTimeout = max(1, Int(timeout))
+        // Plain loopback connect: the local port is left to the system. (Binding the
+        // client's local endpoint to the same 127.0.0.1:port the forwarder listens on
+        // conflicts with that listener, so every connection failed.)
         let params = NWParameters(tls: tls, tcp: tcp)
-        params.allowLocalEndpointReuse = true
-        params.requiredLocalEndpoint = .hostPort(host: Line.localHost, port: port)
         let conn = NWConnection(host: Line.localHost, port: port, using: params)
         let box = StateBox()
         let sem = DispatchSemaphore(value: 0)
